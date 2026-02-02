@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About LtnOS - Origin Story</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 3rem;
+            animation: slideIn 0.6s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #667eea;
+            margin: 2rem 0 1rem;
+            font-weight: 600;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 2rem;
+            font-weight: 400;
+        }
+
+        p {
+            color: #333;
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 0.2rem 0.6rem;
+            border-radius: 6px;
+            font-weight: 600;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .quote {
+            border-left: 4px solid #667eea;
+            padding-left: 1.5rem;
+            margin: 2rem 0;
+            font-style: italic;
+            color: #555;
+        }
+
+        .key-points {
+            background: #f8f9ff;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .key-points ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .key-points li {
+            padding: 0.5rem 0;
+            padding-left: 1.8rem;
+            position: relative;
+            color: #333;
+        }
+
+        .key-points li::before {
+            content: "⚡";
+            position: absolute;
+            left: 0;
+            font-size: 1.2rem;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 3rem;
+            font-style: italic;
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        .version-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            .container {
+                padding: 2rem 1.5rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            p {
+                font-size: 1rem;
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <span class="version-badge">Version 1.0 "Nebula"</span>
+        <h1>About LtnOS</h1>
+        <p class="subtitle">Origin of LtnOS</p>
+
+        <p>
+            LtnOS started as a personal project by Jacob (aka <span class="highlight">Lightning</span> on social media) when he was experimenting with different operating systems and wanting something that felt faster, cleaner, and more fun than regular ones. Instead of just using existing systems, he decided to build his own customized OS experience based on Linux, optimized for performance, simplicity, and creativity.
+        </p>
+
+        <p>
+            The name <span class="highlight">LtnOS</span> comes from "LTN," short for Lightning, representing speed and efficiency — exactly what this system is meant to deliver. Over time, the project evolved from just testing and learning into a fully usable ISO that others can try.
+        </p>
+
+        <h2>What Makes LtnOS Different?</h2>
+
+        <p>
+            LtnOS is designed for users who want a lightweight, smooth, and modern-feeling system without unnecessary bloat. It's built for students, creators, developers, and anyone who enjoys exploring new tech rather than sticking to the same old default systems.
+        </p>
+
+        <div class="key-points">
+            <ul>
+                <li><strong>Fast & Efficient</strong> — Built on Arch Linux for maximum performance</li>
+                <li><strong>Clean & Modern</strong> — GNOME Desktop with custom theming</li>
+                <li><strong>Ready to Use</strong> — Over 150 pre-installed applications</li>
+                <li><strong>For Everyone</strong> — Students, creators, developers, tech enthusiasts</li>
+                <li><strong>Always Evolving</strong> — Regular updates and improvements</li>
+            </ul>
+        </div>
+
+        <h2>The Journey</h2>
+
+        <div class="quote">
+            "This project is still evolving, and future versions of LtnOS will continue to improve with better performance, new features, and community feedback."
+        </div>
+
+        <p>
+            What began as a personal learning experience has grown into something that others can actually use and enjoy. LtnOS represents countless hours of testing, tweaking, and refining to create an operating system that's not just functional, but genuinely enjoyable to use every day.
+        </p>
+
+        <p>
+            Whether you're coding, creating content, gaming, or just browsing, LtnOS provides a solid foundation that gets out of your way and lets you focus on what matters — your work and your creativity.
+        </p>
+
+        <h2>Age is Just a Number</h2>
+
+        <p>
+            You might be surprised to know that the person behind LtnOS is still pretty young — but that's exactly the point. You don't need to be an adult or have years of experience to create something real and useful. If you're passionate about technology and willing to learn, you can build anything.
+        </p>
+
+        <p>
+            LtnOS is proof that <strong>anyone can do this</strong>. Whether you're 11, 15, 20, or 50 — if you have curiosity and dedication, you can learn Linux, customize systems, and even build your own operating system. All it takes is time, patience, and the willingness to experiment and learn from mistakes.
+        </p>
+
+        <div class="quote">
+            "If I can do this, so can you. Don't let age or experience hold you back from creating something awesome."
+        </div>
+
+        <div class="signature">
+            — Jacob (Lightning) ⚡
+        </div>
+    </div>
+</body>
+</html>
